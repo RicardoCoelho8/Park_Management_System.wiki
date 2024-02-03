@@ -1,0 +1,32 @@
+@startuml
+actor ParkManager
+entity DisplayController
+entity DisplayServiceImpl
+entity ParkRepository
+entity BarrierRepository
+entity DisplayRepository
+
+ParkManager -> DisplayController : HTTP POST /update
+DisplayController -> DisplayServiceImpl : updateDisplayMessage()
+DisplayServiceImpl -> ParkRepository : findByParkNumber()
+alt Park not found
+    DisplayServiceImpl -> DisplayServiceImpl : toBarrierDisplayDTOFailure()
+else Park found
+    DisplayServiceImpl -> BarrierRepository : getBarrierByBarrierID()
+    alt Barrier not found
+        DisplayServiceImpl -> DisplayServiceImpl : toBarrierDisplayDTOFailure()
+    else Barrier found
+        DisplayServiceImpl -> DisplayRepository : findAllByBarrierNumber()
+        alt No displays found
+            DisplayServiceImpl -> DisplayServiceImpl : toBarrierDisplayDTOFailure()
+        else Displays found
+            loop for each Display
+                DisplayServiceImpl -> Display : setMessage()
+            end
+            DisplayServiceImpl -> DisplayRepository : saveAll()
+        end
+    end
+end
+DisplayController <-- DisplayServiceImpl : return BarrierDisplayDTO
+ParkManager <-- DisplayController : ResponseEntity<BarrierDisplayDTO>
+@enduml

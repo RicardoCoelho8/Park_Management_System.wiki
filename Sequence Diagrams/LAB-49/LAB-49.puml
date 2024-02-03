@@ -1,0 +1,28 @@
+@startuml
+actor Barrier
+entity BarrierController
+entity BarrierServiceImpl
+entity BarrierRepository
+entity CustomerRepository
+entity VehicleRepository
+entity ParkRepository
+entity SpotRepository
+entity PaymentHistoryRepository
+
+Barrier -> BarrierController : HTTP POST /entrance
+BarrierController -> BarrierServiceImpl : entranceOpticalReader()
+BarrierServiceImpl -> VehicleRepository : getVehicleByPlateNumber()
+BarrierServiceImpl -> CustomerRepository : findByCustomerID()
+BarrierServiceImpl -> BarrierRepository : getBarrierByBarrierID()
+BarrierServiceImpl -> ParkRepository : findByParkNumber()
+BarrierServiceImpl -> SpotRepository : getSpotsByParkIDAndOccupiedAndOperational()
+BarrierServiceImpl -> PaymentHistoryRepository : findAllByCustomerIDAndPaid()
+alt checks fail
+    BarrierServiceImpl -> BarrierServiceImpl : createFailureMessage()
+else checks pass
+    BarrierServiceImpl -> BarrierServiceImpl : processParking()
+    BarrierServiceImpl -> BarrierServiceImpl : updateDisplayMessages()
+end
+BarrierController <-- BarrierServiceImpl : return BarrierDisplayDTO
+Barrier <-- BarrierController : ResponseEntity<BarrierDisplayDTO>
+@enduml

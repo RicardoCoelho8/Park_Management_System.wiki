@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2023-11-28T17:46:54.814Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36" etag="5wM65C0zYdNUS5SisQL3" version="22.1.4" type="device">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="3164" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1" source="YQ31e89WpvJrdAqEIaWc-2" target="YQ31e89WpvJrdAqEIaWc-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-70" y="190" />
+              <mxPoint x="-70" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-2" value="Park Controller" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="-200" y="90" width="100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-4" value="Receives an HTTP GET Request" style="html=1;verticalAlign=bottom;startArrow=circle;startFill=1;endArrow=open;startSize=6;endSize=8;curved=0;rounded=0;" edge="1" parent="1" target="YQ31e89WpvJrdAqEIaWc-2">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="-350" y="170" as="sourcePoint" />
+            <mxPoint x="-310" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1" source="YQ31e89WpvJrdAqEIaWc-5" target="YQ31e89WpvJrdAqEIaWc-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="210" />
+              <mxPoint x="310" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-5" value="Park Service" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="130" y="90" width="100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-7" value="get current number of available spots inside each park" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="158" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" edge="1" parent="1" target="YQ31e89WpvJrdAqEIaWc-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="179.5" y="290" as="sourcePoint" />
+            <mxPoint x="865" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="291" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-8" value="Park Repository" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="370" y="90" width="100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-10" value="find all parks" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="250" y="178" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-11" value="Spot Repository" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="590" y="90" width="100" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-14" value="get spots by park id and returns all that are not ocupied and operacional" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="190" y="260" width="410" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-15" value="return all parks" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1" source="YQ31e89WpvJrdAqEIaWc-8" target="YQ31e89WpvJrdAqEIaWc-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="250" as="sourcePoint" />
+            <mxPoint x="280" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-16" value="return spots" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1" source="YQ31e89WpvJrdAqEIaWc-11" target="YQ31e89WpvJrdAqEIaWc-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="600" as="sourcePoint" />
+            <mxPoint x="450" y="600" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="410" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YQ31e89WpvJrdAqEIaWc-17" value="returns a list of spots available for each park" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1" source="YQ31e89WpvJrdAqEIaWc-5" target="YQ31e89WpvJrdAqEIaWc-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="610" as="sourcePoint" />
+            <mxPoint x="450" y="610" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="20" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

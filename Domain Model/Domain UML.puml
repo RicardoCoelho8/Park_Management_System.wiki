@@ -1,0 +1,233 @@
+@startuml
+
+package "'User' Aggregate" <<Rectangle>> {
+    class User <<Aggregate Root>> {
+    }
+
+    class Vehicle <<Entity>>{
+      String plateNumber
+    }
+
+    enum VehicleType{
+      AUTOMOBILE
+      MOTORCYCLE
+    }
+
+    enum VehicleEnergySource{
+      FUEL
+      GPL
+      ELECTRIC
+      PLUG_IN_HYBRID
+    }
+
+    class UserId <<Value Object>>{
+      Int id
+    }
+
+    class Status<<Value Object>>{
+      Enum status
+    }
+
+    class Name  << Value Object >> {
+      string firstName
+      string lastName
+    }
+
+    class Wallet  << Value Object >> {
+      Int parkies
+    }
+
+    class Email <<Value Object>>{
+      String email
+    }
+
+    entity PaymentMethod <<Value Object>> {
+      Enum paymentMethod
+    }
+
+    class Nif <<Value Object>> {
+      Int nif
+    }
+
+    class Password <<Value Object>> {
+      String password
+    }
+}
+
+
+package "'Park' Aggregate" <<Rectangle>> {
+    entity Park <<Aggregate Root>> {
+
+    }
+
+    entity SpotHistory <<Entity>> {
+        Long spotHistoryId
+        String spotNumber
+        String HistoryOperational
+    }
+
+    class ParkingHistory<<Entity>>{
+      datetime startDate
+      datetime endDate
+    }
+
+    class ParkId <<Value Object>>{
+      Long parkID
+    }
+
+    class ParkNumber <<Value Object>>{
+        Long parkNumber
+    }
+
+    class Spot  << Entity >> {
+      Long spotId
+      String spotNumber
+      Int floorLevel
+      bool occupied
+      bool operacional
+    }
+
+    enum SpotVehicleType{
+      AUTOMOBILE
+      MOTORCYCLE
+    }
+
+    enum SpotType{
+      FUEL
+      GPL
+      ELECTRIC
+      PLUG_IN_HYBRID
+    }
+
+    class Occupancy << Value Object >> {
+      Int maxOccupancy
+    }
+
+    class ParkyConfig << Value Object >> {
+      Int parkiesPerHour
+      Int parkiesMinuteRatio
+    }
+
+    class Barriers  << Entity >> {
+      Long barrierID
+      String barrierNumber
+      Enum state
+    }
+
+    class Display <<Entity>> {
+      Long displayID
+      String displayNumber
+      Enum state
+      String message
+      Int occupancy
+    }
+
+    class Location << Value Object >> {
+      float latitude
+      float longitude
+    }
+
+    class PriceTableEntry <<Entity>> {
+      Long entryId
+      String periodStart
+      String periodEnd
+    }
+
+    class ThresholdCost <<Value Object>> {
+      Int thresholdMinutes
+      float costPerMinuteAutomobiles
+      float costPerMinuteMotorcycles
+    }
+}
+
+package "'Payments' Aggregate" <<Rectangle>> {
+    entity Payments << Aggregate Root >> {
+    }
+
+    class PaymentHistory<<Entity>>{
+      float price
+      Boolean paid
+    }
+
+    class PaymentsTableRow << Value Object >> {
+      datetime periodStart
+      datetime periodEnd
+      datetime fractionStart
+      datetime fractionEnd
+      string vehicleType
+      float price
+    }
+
+    class Discount << Value Object >> {
+      float discount
+    }
+
+    class Invoice << Value Object >> {
+      float discharge
+    }
+
+    class Subscription <<Value Object>> {
+      datetime startDate
+      datetime EndDate
+      float price
+      Enum type
+    }
+}
+
+'begin park package
+Park "1" -- "0..*" ParkingHistory : has >
+Park "1" -- "1.*" PriceTableEntry: has >
+Park "1" -- "*" Spot : has >
+Park "1" -- "1" ParkNumber : has a >
+Park "1" -- "1" ParkId : has >
+Park "1" -- "1" Occupancy: is identified by >
+Park "1" -- "1.*" Barriers: contains >
+Park "1" -- "1.*" Display : has a >
+Park "1" -- "1" Location: has a >
+Park "1" -- "*" User: managers, subscribers >
+Park "1" -- "1" ParkyConfig: has >
+
+Spot "1" -- "1" SpotVehicleType: has >
+Spot "1" -- "1" SpotType: has >
+Spot "1" -- "*" SpotHistory: has >
+
+Barriers "1" -- "1.*" Display: contains >
+
+PriceTableEntry "1" -- "*" ThresholdCost: has >
+
+'end park package
+
+
+'begin payments package
+Payments "1" -- "0..*" PaymentHistory: has >
+Payments "1" -- "1" Invoice: is identified by >
+Payments "1" -- "0..*" Discount: has >
+Payments "1" -- "1" User: has >
+Payments "1" -- "1..*" PaymentsTableRow: has >
+
+Subscription "1" -- "1..*" Payments: has >
+
+'end payments package
+
+'begin User package
+User "1" -- "1" Status: has >
+User "1..*" -left- "1..3" Vehicle: has >
+User "1" -up- "1" Name: has a >
+User "1" -down- "0..1" Wallet: has a >
+User "1" -down- "1" Email: has >
+User "1" -up- "1" Nif: has >
+User "1" -up- "1" Password: has >
+User "1" -up- "1" UserId: has >
+User "1" -up- "0..1" Subscription: has >
+User "1" -up- "0..1" PaymentMethod: has >
+
+Vehicle "1" -- "0..*" Payments: has >
+Vehicle "1" -- "1" VehicleType: has >
+Vehicle "1" -- "1" VehicleEnergySource: has >
+
+ParkingHistory "0..*" -up- "1" User: has >
+
+PaymentHistory "0..*" -up- "1" User: has >
+
+'end User package
+@enduml
