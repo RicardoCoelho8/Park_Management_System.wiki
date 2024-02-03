@@ -50,6 +50,6 @@ Git
 
 **Note:** The frontend app interface is optimized for specific devices: the Customer and Park Manager screens are designed for a tablet view, while the User screen is tailored for mobile devices. For the best user experience, we recommend adjusting your browser window size or using the browser's DevTools to simulate a tablet or mobile screen when accessing these different sections of the application.
 
-## Sprint Documentation
+## System details and team details
 
 [System details and team details)](./Sprint%20A)
