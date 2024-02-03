@@ -299,9 +299,9 @@ Evaluate each criterion in the existing DoD. Consider whether each criterion con
 
 | Role | ID       |
 |------|----------|
-| QA   | 1190490  |
-| PM   | 1170680  |
-| BA   | 1191446  |
+| QA   | Daniel Carvalho|
+| PM   | Ivo Castro|
+| BA   | Ricardo Coelho|
 | Dev  | All      |
 
 # Phase 2
