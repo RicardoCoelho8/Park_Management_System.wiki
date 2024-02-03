@@ -48,6 +48,8 @@ Git
   4. **User:** mayaGupta@isep.ipp.pt : 123PasswordX#
   5. **User:** ruiSoares@isep.ipp.pt : 123PasswordX#
 
+**Note:** The frontend app interface is optimized for specific devices: the Customer and Park Manager screens are designed for a tablet view, while the User screen is tailored for mobile devices. For the best user experience, we recommend adjusting your browser window size or using the browser's DevTools to simulate a tablet or mobile screen when accessing these different sections of the application.
+
 ## Sprint Documentation
 
 [Sprint A](./Sprint%20A)
