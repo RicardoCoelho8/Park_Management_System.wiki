@@ -1,6 +1,6 @@
 # System details and team details
 
-- [Sprint A](#sprint-a)
+- [System details and team details](#sprint-a)
 - [Phase 1](#phase-1)
   - [Team Methodology](#team-methodology)
     - [Clarity \& Suitability](#clarity--suitability)
