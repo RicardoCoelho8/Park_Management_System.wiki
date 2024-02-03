@@ -70,3 +70,6 @@ Git
 ### Simulate the entrance and exit of a vehicle in the park
 - For **entrance**, enter a registered license plate number in the **StartBarrierFrontEnd1** component (entrance barrier).
 - For **exit**, do the same in the **StartBarrierFrontEnd2** component (exit barrier).
+
+# Additional Information
+The features and components presented in this system are part of a simulation client developed for LABDSOFT in our Master's program. Please be aware that not all functionalities may be fully implemented or finished. This project serves as a prototype and an academic exercise, showcasing the potential capabilities and design for a park management system. As such, some aspects of the system are conceptual and may require further development for real-world application.
