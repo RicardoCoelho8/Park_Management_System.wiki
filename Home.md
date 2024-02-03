@@ -2,6 +2,9 @@
 ## Overview
 This repository hosts the Park Management System, a comprehensive solution developed as part of the Software development Laboratory (LABDSOF) in our Master’s Degree program at Instituto Superior de Engenharia do Porto (ISEP). This system is designed to provide an improved customer experience for registered users. The system focuses on known customers and learns from their habits to offer them better service every day. Customers who are registered can avoid the hassle of collecting, paying for, and presenting tickets at the exit. The customers just approach the park entrance and enter the park. Likewise, they just approach the exit and leave the park. For each parking visit the customer will receive PARKY “coins” which can be redeemed to pay future parking visits.
 
+**Note:** 
+The features and components presented in this system are part of a simulation client developed for LABDSOFT in our Master's program. Please be aware that not all functionalities may be fully implemented or finished. This project serves as a prototype and an academic exercise, showcasing the potential capabilities and design for a park management system. As such, some aspects of the system are conceptual and may require further development for real-world application.
+
 
 ## Team Members
 Special thanks to all the team members whose dedication and expertise were crucial to the development of this system:
