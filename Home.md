@@ -13,7 +13,8 @@ Special thanks to all the team members whose dedication and expertise were cruci
 * Member 5: Rui Soares
 
 ## Documentation
-For more information on Park Management System, please refer to our comprehensive documentation included in this repository.
+For more information on Park Management System, please refer to our comprehensive documentation included in this repository     
+[System details and team details documentation](./Sprint%20A).
 
 ## How to Use and Clone the System
 ### Prerequisites
@@ -39,21 +40,22 @@ Git
 `npm start`  (start the app)   
 
 ### Run the simulation of Barriers and Display screens of one Park
-`cd ..`    
-`cd StartFrontEnd`
-`StartBarrierFrontEnd1.bat` or `StartBarrierFrontEnd1.sh` (linux users)
-`StartBarrierFrontEnd2.bat` or `StartBarrierFrontEnd2.sh` (linux users)
-`StartDisplayFrontEnd1.bat` or `StartDisplayFrontEnd1.sh` (linux users)
-`StartDisplayFrontEnd2.bat` or `StartDisplayFrontEnd2.sh` (linux users)
-
-**Note:** 
-- **StartBarrierFrontEnd1:** This component represents the entrance barrier of the park. It controls and manages the access of vehicles entering the park.
-- **StartBarrierFrontEnd2:** This is the exit barrier component. It manages and controls the departure of vehicles from the park.
-- **StartDisplayFrontEnd1:** This component works as a display at the park's entrance. It provides necessary information and instructions to the customers as they enter.
-- **StartDisplayFrontEnd2:** Similarly, this component is the display at the park's exit. It presents information to the customers as they leave the park.
+`cd ..`         
+`cd StartFrontEnd`     
+`StartBarrierFrontEnd1.bat` or `StartBarrierFrontEnd1.sh` (linux users)      
+`StartBarrierFrontEnd2.bat` or `StartBarrierFrontEnd2.sh` (linux users)     
+`StartDisplayFrontEnd1.bat` or `StartDisplayFrontEnd1.sh` (linux users)     
+`StartDisplayFrontEnd2.bat` or `StartDisplayFrontEnd2.sh` (linux users)     
 
 
-### Using the System
+### Component Descriptions
+- **StartBarrierFrontEnd1:** Represents the entrance barrier of the park. This component controls and manages the access of vehicles as they enter the park.
+- **StartBarrierFrontEnd2:** Functions as the exit barrier of the park. It manages and controls the departure of vehicles.
+- **StartDisplayFrontEnd1:** Serves as a display at the park's entrance. It provides necessary information and instructions to the customers upon their arrival.
+- **StartDisplayFrontEnd2:** Acts as the display at the park's exit. This component presents relevant information to the customers as they depart from the park.
+
+
+### Using the app
 - **Registered Users:** Log in with your credentials to access the system.
 - **New Users:** Sign up to create an account and start using the parking services.
 - **Pre-Registered Test Users (Username : Password):**
@@ -65,6 +67,7 @@ Git
 
 **Note:** The frontend app interface is optimized for specific devices: the Customer and Park Manager screens are designed for a tablet view, while the User screen is tailored for mobile devices. For the best user experience, we recommend adjusting your browser window size or using the browser's DevTools to simulate a tablet or mobile screen when accessing these different sections of the application.
 
-## System details and team details
 
-[System details and team details](./Sprint%20A)
+### Simulate the entrance and exit of a vehicle in the park
+- For **entrance**, enter a registered license plate number in the **StartBarrierFrontEnd1** component (entrance barrier).
+- For **exit**, do the same in the **StartBarrierFrontEnd2** component (exit barrier).
