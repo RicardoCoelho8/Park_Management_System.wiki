@@ -38,6 +38,21 @@ Git
 `npm install` (install dependencies)    
 `npm start`  (start the app)   
 
+### Run the simulation of Barriers and Display screens of one Park
+`cd ..`    
+`cd StartFrontEnd`
+`StartBarrierFrontEnd1.bat` or `StartBarrierFrontEnd1.sh` (linux users)
+`StartBarrierFrontEnd2.bat` or `StartBarrierFrontEnd2.sh` (linux users)
+`StartDisplayFrontEnd1.bat` or `StartDisplayFrontEnd1.sh` (linux users)
+`StartDisplayFrontEnd2.bat` or `StartDisplayFrontEnd2.sh` (linux users)
+
+**Note:** 
+- **StartBarrierFrontEnd1:** This component represents the entrance barrier of the park. It controls and manages the access of vehicles entering the park.
+- **StartBarrierFrontEnd2:** This is the exit barrier component. It manages and controls the departure of vehicles from the park.
+- **StartDisplayFrontEnd1:** This component works as a display at the park's entrance. It provides necessary information and instructions to the customers as they enter.
+- **StartDisplayFrontEnd2:** Similarly, this component is the display at the park's exit. It presents information to the customers as they leave the park.
+
+
 ### Using the System
 - **Registered Users:** Log in with your credentials to access the system.
 - **New Users:** Sign up to create an account and start using the parking services.
