@@ -1,4 +1,4 @@
-# Sprint A
+# System details and team details
 
 - [Sprint A](#sprint-a)
 - [Phase 1](#phase-1)
