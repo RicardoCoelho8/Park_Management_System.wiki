@@ -1,86 +1,95 @@
 # Sprint A
 
-* [Phase 1](#phase-1)
-  * [Team Methodology](#team-methodology)
-    * [Clarity & Suitability](#clarity--suitability)
-    * [Adaptability](#adaptability)
-    * [Evaluation](#evaluation)
-  * [Definition of Ready](#definition-of-ready)
-  * [Definition of Ready Review Plan](#definition-of-ready-review-plan)
-  * [Definition of Done](#definition-of-done)
-  * [Definition of Done Review Plan](#definition-of-done-review-plan)
-  * [Role Identification and Assignment](#role-identification-and-assignment)
-* [Phase 2](#phase-2)
-  * [Research on the project domain](#research-on-the-project-domain)
-  * [Research on related works](#research-on-related-works)
-    * [Parkable's Parking Management System](#parkables-parking-management-system)
-    * [Wayleadr's Parking Management System](#wayleadrs-parking-management-system)
-    * [AirGarage Solution](#airgarage-solution)
-    * [Value Analysis](#value-analysis)
-  * [Technologies](#technologies)
-    * [Front-End](#front-end)
-      * [React](#react)
-      * [TypeScript](#typescript)
-      * [Webpack](#webpack)
-      * [Babel](#babel)
-      * [Jest](#jest)
-      * [Enzyme](#enzyme)
-      * [React Testing Library](#react-testing-library)
-      * [Node.js](#nodejs)
-    * [Back-End](#back-end)
-      * [Spring Boot](#spring-boot)
-      * [SonarLint](#sonarlint)
-      * [JUnit](#junit)
-      * [Mockito](#mockito)
-      * [Postgres](#postgres)
-      * [RabbitMQ](#rabbitmq)
-      * [Docker](#docker)
-      * [Spring Cloud, Spring Security, Eureka](#spring-cloud-spring-security-eureka)
-  * [Architectures](#architectures)
-    * [Microservices](#microservices-)
-    * [Database per service](#database-per-service-)
-    * [API Gateway Pattern](#api-gateway-pattern)
-    * [Publish/Subscribe Pattern](#publishsubscribe-pattern)
-  * [Functional requirements (epics/features) and NFRs](#functional-requirements-epicsfeatures-and-nfrs)
-    * [Epics](#epics)
-    * [NFRs](#nfrs)
-      * [Availability](#availability)
-      * [Performance](#performance)
-      * [Asynchronous Processing & Communication](#asynchronous-processing--communication)
-      * [Security](#security)
-      * [Reliability](#reliability)
-      * [Scalability](#scalability)
-      * [DevOps & CI/CD](#devops--cicd)
-      * [Containerization](#containerization)
-      * [Compliance & Accessibility](#compliance--accessibility)
-      * [Monitoring & Analytics](#monitoring--analytics)
-* [Phase 3](#phase-3)
-  * [Functional Scope proposal](#functional-scope-proposal)
-    * [Product Vision](#product-vision)
-    * [Actors](#actors)
-    * [User Personas](#user-personas)
-      * [Persona Name: "Xavier"](#persona-name-xavier)
-      * [Persona Name: "Marta"](#persona-name-marta)
-      * [Persona Name: "Paulo"](#persona-name-paulo)
-      * [Persona Name: "Ana"](#persona-name-ana)
-    * [General Workflow](#general-workflow)
-  * [Domain Model](#domain-model)
-  * [Implementation Model](#implementation-model)
-  * [Prioritization scheme](#prioritization-scheme-)
-  * [Review Plan for Sprint 1](#review-plan-for-sprint-1)
-  * [Operating Costs Estimation](#operating-costs-estimation)
-    * [Initial System Development](#initial-system-development)
-    * [Operational Expenses](#operational-expenses)
-    * [Project Management and Quality Assurance](#project-management-and-quality-assurance)
-    * [Documentation and Training](#documentation-and-training)
-    * [Contingency and Miscellaneous Costs](#contingency-and-miscellaneous-costs)
-    * [Legal and Compliance](#legal-and-compliance)
-    * [Total Cost](#total-cost)
-  * [Key Assumptions & Dependencies & Risk Management Plan](#key-assumptions--dependencies--risk-management-plan)
-    * [Key Assumptions](#key-assumptions)
-    * [Dependencies](#dependencies)
-    * [Risk Management Plan](#risk-management-plan)
-* [References](#references)
+- [Sprint A](#sprint-a)
+- [Phase 1](#phase-1)
+  - [Team Methodology](#team-methodology)
+    - [Clarity \& Suitability](#clarity--suitability)
+    - [Adaptability](#adaptability)
+    - [Evaluation](#evaluation)
+  - [Definition of Ready](#definition-of-ready)
+  - [Definition of Ready Review Plan](#definition-of-ready-review-plan)
+  - [Definition of Done](#definition-of-done)
+  - [Definition of Done Review Plan](#definition-of-done-review-plan)
+  - [Role Identification and Assignment](#role-identification-and-assignment)
+- [Phase 2](#phase-2)
+  - [Research on the project domain](#research-on-the-project-domain)
+  - [Research on related works](#research-on-related-works)
+    - [Parkable's Parking Management System](#parkables-parking-management-system)
+    - [Wayleadr's Parking Management System](#wayleadrs-parking-management-system)
+    - [AirGarage Solution](#airgarage-solution)
+    - [Value Analysis](#value-analysis)
+  - [Technologies](#technologies)
+    - [Front-End](#front-end)
+      - [React](#react)
+      - [TypeScript](#typescript)
+      - [Webpack](#webpack)
+      - [Babel](#babel)
+      - [Jest](#jest)
+      - [Enzyme](#enzyme)
+      - [React Testing Library](#react-testing-library)
+      - [Node.js](#nodejs)
+    - [Back-End](#back-end)
+      - [Spring Boot](#spring-boot)
+      - [SonarLint](#sonarlint)
+      - [JUnit](#junit)
+      - [Mockito](#mockito)
+      - [Postgres](#postgres)
+      - [RabbitMQ](#rabbitmq)
+      - [Docker](#docker)
+      - [Spring Cloud, Spring Security, Eureka](#spring-cloud-spring-security-eureka)
+  - [Architectures](#architectures)
+    - [Microservices](#microservices)
+    - [Database per service](#database-per-service)
+    - [API Gateway Pattern](#api-gateway-pattern)
+    - [Publish/Subscribe Pattern](#publishsubscribe-pattern)
+  - [Functional requirements (epics/features) and NFRs](#functional-requirements-epicsfeatures-and-nfrs)
+    - [Epics](#epics)
+    - [NFRs](#nfrs)
+      - [Availability](#availability)
+      - [Performance](#performance)
+      - [Asynchronous Processing \& Communication](#asynchronous-processing--communication)
+      - [Security](#security)
+      - [Reliability](#reliability)
+      - [Scalability](#scalability)
+      - [DevOps \& CI/CD](#devops--cicd)
+      - [Containerization](#containerization)
+      - [Compliance \& Accessibility](#compliance--accessibility)
+      - [Monitoring \& Analytics](#monitoring--analytics)
+- [Phase 3](#phase-3)
+  - [Functional Scope proposal](#functional-scope-proposal)
+    - [Product Vision](#product-vision)
+    - [Actors](#actors)
+    - [User Personas](#user-personas)
+      - [Persona Name: "Xavier"](#persona-name-xavier)
+      - [Persona Name: "Marta"](#persona-name-marta)
+      - [Persona Name: "Paulo"](#persona-name-paulo)
+      - [Persona Name: "Ana"](#persona-name-ana)
+    - [Persona Name: "Elisabete"](#persona-name-elisabete)
+    - [General Workflow](#general-workflow)
+  - [Domain Model](#domain-model)
+  - [Implementation Model](#implementation-model)
+  - [Prioritization scheme](#prioritization-scheme)
+  - [Review Plan for Sprint 1](#review-plan-for-sprint-1)
+    - [Review Objectives](#review-objectives)
+    - [Sprint Demo](#sprint-demo)
+    - [Review of Sprint Goals](#review-of-sprint-goals)
+    - [Retrospective](#retrospective)
+    - [Stakeholder Feedback](#stakeholder-feedback)
+    - [Metrics and Performance Analysis](#metrics-and-performance-analysis)
+    - [Action Items](#action-items)
+  - [Operating Costs Estimation](#operating-costs-estimation)
+    - [Initial System Development](#initial-system-development)
+    - [Operational Expenses](#operational-expenses)
+    - [Project Management and Quality Assurance](#project-management-and-quality-assurance)
+    - [Documentation and Training](#documentation-and-training)
+    - [Contingency and Miscellaneous Costs](#contingency-and-miscellaneous-costs)
+    - [Legal and Compliance](#legal-and-compliance)
+    - [Total Cost](#total-cost)
+  - [Key Assumptions \& Dependencies \& Risk Management Plan](#key-assumptions--dependencies--risk-management-plan)
+    - [Key Assumptions](#key-assumptions)
+    - [Dependencies](#dependencies)
+    - [Risk Management Plan](#risk-management-plan)
+- [References](#references)
 
 # Phase 1
 
@@ -142,10 +151,10 @@ To check if a user story is ready, it should fulfil all the requirements in the 
 | Does it align with the project goals and objectives?                |           |
 | Does it follow the Who, What, Why format?                           |           |
 
-| E - Estimatable                                                                             | Yes/No/NA |
-|---------------------------------------------------------------------------------------------|-----------|
-| Can the development team estimate the effort and complexity of the user story?              |           |
-| Are the requirements and acceptance criteria clear enough for accurate estimation?          |           |
+| E - Estimable                                                                      | Yes/No/NA |
+|------------------------------------------------------------------------------------|-----------|
+| Can the development team estimate the effort and complexity of the user story?     |           |
+| Are the requirements and acceptance criteria clear enough for accurate estimation? |           |
 
 | S - Small                                                                           | Yes/No/NA |
 |-------------------------------------------------------------------------------------|-----------|
@@ -203,9 +212,8 @@ To check if a user story is done, it should fulfil all the requirements in the n
 
 | Quality Assurance                                                   | Yes/No/NA |
 |---------------------------------------------------------------------|-----------|
-| All integration and unit tests for the feature pass successfully    |           |
+| All tests for the feature pass successfully                         |           |
 | The product ensures it meets the requirements and user expectations |           |
-| It complies with the overall 80% code coverage                      |           |
 | The feature doesn't cause regressions in existing functionality     |           |
 | Code peer-reviewed                                                  |           |
 
@@ -236,13 +244,10 @@ To check if a user story is done, it should fulfil all the requirements in the n
 | User Experience                                                         | Yes/No/NA |
 |-------------------------------------------------------------------------|-----------|
 | Ensure the feature complies with WCAG                                   |           |
-| Evaluate the feature's user interface for usability and user experience |           |
 
 | Integration/Deployment                                   | Yes/No/NA |
 |----------------------------------------------------------|-----------|
 | The feature integrates with all parts of the application |           |
-| It does not compromise the deployment of the application |           |
-| CI/CD pipeline builds and deploys                        |           |
 
 ## Definition of Done Review Plan
 
@@ -862,6 +867,47 @@ Ana is an experienced Customer Manager working for a parking management company 
 - Tools for tracking customer engagement, including ranking features.
 - Integration with the PARKY rewards system for bulk coin assignments.
 - Notification and messaging features for staying in touch with customers and addressing their needs.
+
+### Persona Name: "Elisabete"
+
+**Demographics**
+
+- Age: 42
+- Occupation: Environmental Consultant
+- Location: Coimbra, Portugal
+- Languages: Portuguese (Primary), English (Proficient)
+
+**Background**
+
+Elisabete is a dedicated environmental consultant residing in Coimbra, Portugal. Due to a movement impairment, she relies on a wheelchair for mobility. Despite the challenges she faces, Elisabete is determined to lead an active and purposeful life, advocating for accessibility and inclusivity in various aspects of society. In her free time, she enjoys reading, participating in online forums, and engaging in discussions about accessibility and environmental sustainability.
+
+**Goals**
+
+- Advocate for increased accessibility in public spaces, including parking facilities.
+- Find parking spots with designated accessible spaces and amenities to facilitate her mobility.
+- Support businesses and organizations that prioritize inclusivity and sustainability.
+- Earn PARKY coins to contribute to accessibility initiatives and promote their adoption in public spaces.
+
+**Challenges/Pain Points**
+
+- Difficulty in finding accessible parking spaces, especially during peak hours.
+- Navigating through parking facilities with inadequate accessibility features.
+- Balancing professional commitments with the need for accessible and convenient parking solutions.
+- Limited options for eco-friendly transportation that accommodates her mobility needs.
+
+**Behaviors**
+
+- Actively uses apps and platforms to find accessible parking spaces with proper amenities.
+- Advocates for accessible and inclusive practices, sharing experiences on social media.
+- Values businesses that prioritize accessibility and sustainability, promoting them within her network.
+- Accumulates PARKY coins through referrals to encourage others to adopt accessible and sustainable practices.
+
+**Preferred Features**
+
+- A mobile app offering real-time updates on accessible parking spaces, including details on amenities.
+- Integration with accessibility initiatives, providing incentives for businesses offering improved accessibility.
+- Accessibility-focused features in the monthly subscription options for regular parking needs.
+- Personalized customer support with a focus on addressing accessibility-related concerns.
 
 ### General Workflow
 
