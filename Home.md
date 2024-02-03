@@ -52,4 +52,4 @@ Git
 
 ## System details and team details
 
-[System details and team details)](./Sprint%20A)
+[System details and team details](./Sprint%20A)
