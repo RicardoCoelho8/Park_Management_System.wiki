@@ -13,7 +13,7 @@ Special thanks to all the team members whose dedication and expertise were cruci
 
 ## Documentation
 For more information on Park Management System, please refer to our comprehensive documentation included in this repository.         
-[System details and team details documentation](./Sprint%20A)
+[System details and team details documentation](./System-details-and-team-details)
 
 ## How to Use and Clone the System
 ### Prerequisites
