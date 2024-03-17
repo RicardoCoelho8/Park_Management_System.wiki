@@ -911,7 +911,7 @@ Elisabete is a dedicated environmental consultant residing in Coimbra, Portugal.
 
 ### General Workflow
 
-![WORKFLOW.drawio.png](https://bitbucket.org/repo/y7r7jKk/images/1384382706-WORKFLOW.drawio.png)
+![WORKFLOW.drawio.png](./Workflow/WORKFLOW.png "Workflow")
 
 Initial Phase:
 
