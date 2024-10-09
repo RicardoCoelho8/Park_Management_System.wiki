@@ -184,7 +184,7 @@ Park "1" -- "1" Occupancy: is identified by >
 Park "1" -- "1.*" Barriers: contains >
 Park "1" -- "1.*" Display : has a >
 Park "1" -- "1" Location: has a >
-Park "1" -- "*" User: managers, subscribers >
+'Park "1" -- "*" User: managers, subscribers >
 Park "1" -- "1" ParkyConfig: has >
 
 Spot "1" -- "1" SpotVehicleType: has >
@@ -202,7 +202,7 @@ PriceTableEntry "1" -- "*" ThresholdCost: has >
 Payments "1" -- "0..*" PaymentHistory: has >
 Payments "1" -- "1" Invoice: is identified by >
 Payments "1" -- "0..*" Discount: has >
-Payments "1" -- "1" User: has >
+'Payments "1" -- "1" User: has >
 Payments "1" -- "1..*" PaymentsTableRow: has >
 
 Subscription "1" -- "1..*" Payments: has >
@@ -218,16 +218,16 @@ User "1" -down- "1" Email: has >
 User "1" -up- "1" Nif: has >
 User "1" -up- "1" Password: has >
 User "1" -up- "1" UserId: has >
-User "1" -up- "0..1" Subscription: has >
+'User "1" -up- "0..1" Subscription: has >
 User "1" -up- "0..1" PaymentMethod: has >
 
-Vehicle "1" -- "0..*" Payments: has >
+'Vehicle "1" -- "0..*" Payments: has >
 Vehicle "1" -- "1" VehicleType: has >
 Vehicle "1" -- "1" VehicleEnergySource: has >
 
-ParkingHistory "0..*" -up- "1" User: has >
+'ParkingHistory "0..*" -up- "1" User: has >
 
-PaymentHistory "0..*" -up- "1" User: has >
+'PaymentHistory "0..*" -up- "1" User: has >
 
 'end User package
 @enduml
